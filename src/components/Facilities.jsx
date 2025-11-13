@@ -1,5 +1,6 @@
 import React from "react";
-import './Facilities.css'
+import WeddingStay from "./WeddingStay";
+import "./Facilities.css";
 
 const Facilities = () => {
   const facilities = [
@@ -14,17 +15,21 @@ const Facilities = () => {
     { name: "Security", icon: "🔒", description: "CCTV surveillance" },
     { name: "House Keeping", icon: "🧹", description: "Daily cleaning service" },
     { name: "Luggage Storage", icon: "🎒", description: "Safe baggage keeping" },
-    { name: "Parking", icon: "🅿️", description: "Vehicle parking space" }
+    { name: "Parking", icon: "🅿️", description: "Vehicle parking space" },
   ];
 
   return (
     <section id="facilities" className="facilities-section">
       <div className="facilities-container">
+        {/* === Header === */}
         <div className="facilities-header">
           <h2 className="facilities-title">Our Facilities</h2>
-          <p className="facilities-subtitle">Everything you need for a comfortable stay</p>
+          <p className="facilities-subtitle">
+            Everything you need for a comfortable stay
+          </p>
         </div>
-        
+
+        {/* === Facilities Grid === */}
         <div className="facilities-grid">
           {facilities.map((facility, index) => (
             <div key={index} className="facility-card">
@@ -36,6 +41,12 @@ const Facilities = () => {
             </div>
           ))}
         </div>
+
+        {/* ✅ Wedding Stay Section — placed after all facilities */}
+        <div className="wedding-stay-wrapper">
+  <WeddingStay />
+</div>
+
       </div>
     </section>
   );

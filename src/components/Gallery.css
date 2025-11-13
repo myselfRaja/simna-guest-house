@@ -56,6 +56,12 @@
   transition: transform 0.3s ease;
 }
 
+/* Special fix only for gallery0.jpg */
+.gallery0-fix {
+  object-position: 50% 10% !important;  
+}
+
+
 .gallery-item:hover .gallery-image {
   transform: scale(1.1);
 }
@@ -198,3 +204,5 @@
     font-size: 2rem;
   }
 }
+
+

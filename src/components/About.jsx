@@ -25,6 +25,7 @@ const About = () => (
           <span className="highlight-icon">🧼</span>
           <span>Premium Hygiene</span>
         </div>
+        
       </div>
     </div>
   </section>

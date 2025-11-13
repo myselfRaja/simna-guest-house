@@ -57,12 +57,12 @@ const Footer = () => {
             <p>
               Designed by{" "}
               <a 
-                href="https://razasahebstudio.vercel.app/" 
+                href="https://www.onligro.com/" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="designer-link"
               >
-                Ahmad Raja
+                OnliGro
               </a>
             </p>
           </div>

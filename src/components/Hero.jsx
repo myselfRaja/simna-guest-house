@@ -7,63 +7,71 @@ const Hero = () => {
 
   return (
     <section id="hero" className="hero-section">
+      {/* === Background Layer === */}
       <div className="hero-background">
-        <div 
+        <div
           className="hero-image"
           style={{ backgroundImage: "url('/hero.png')" }}
         ></div>
-        <div className="hero-overlay"></div>
+        <div className="hero-gradient-overlay"></div>
       </div>
-      
-      <div className="hero-content">
-        <div className="hero-badge">
-          <span>⭐ 4.8 Rating</span>
-        </div>
-        
-        <h1 className="hero-title">
-          Simna Guest House
-          <span className="hero-subtitle">Kolkata</span>
-        </h1>
-        
-        
 
+      {/* === Main Content === */}
+      <div className="hero-content">
+        {/* Badge */}
+        <div className="hero-badge">
+          <span>⭐ Rated 4.8 by Guests</span>
+        </div>
+
+        {/* Title */}
+        <h1 className="hero-title">
+          Welcome to <span className="highlight">Simna Guest House</span>
+          <span className="hero-subtitle">Your Comfort Stay in Kolkata</span>
+        </h1>
+
+        {/* Offer Line */}
+        <p className="hero-offer">
+          🎉 <b>Special:</b> Wedding Guest Stay – ₹1000/room (4 rooms, up to 15 guests)
+        </p>
+
+        {/* Features */}
         <div className="hero-features">
           <div className="feature-item">
             <span className="feature-icon">🛌</span>
-            <span>Comfortable Rooms</span>
+            <span>Comfortable AC Rooms</span>
           </div>
           <div className="feature-item">
             <span className="feature-icon">📍</span>
-            <span>Prime Location</span>
+            <span>Near New Market, Kolkata</span>
           </div>
           <div className="feature-item">
             <span className="feature-icon">💰</span>
-            <span>Budget Friendly</span>
+            <span>Affordable Pricing</span>
           </div>
         </div>
 
+        {/* Buttons */}
         <div className="hero-buttons">
           <a
-            href={`https://wa.me/${whatsapp}?text=Hi, I want to enquire about room availability at Simna Guest House`}
+            href={`https://wa.me/${whatsapp}?text=Hi, I want to book a room at Simna Guest House`}
             className="btn btn-whatsapp"
             target="_blank"
             rel="noreferrer"
           >
-            <span className="btn-icon">💬</span>
-            WhatsApp Inquiry
+            💬 WhatsApp Us
           </a>
           <a href={`tel:+91${phone}`} className="btn btn-call">
-            <span className="btn-icon">📞</span>
-            Call Now
+            📞 Call Now
           </a>
         </div>
 
+        {/* Location */}
         <div className="hero-location">
-          <span className="location-pin">📍</span>
-          New Market, Kolkata • Open 24/7
+          📍 Near New Market, Kolkata • Open 24/7
         </div>
       </div>
 
+      {/* Scroll Indicator */}
       <div className="hero-scroll-indicator">
         <span>Scroll Down</span>
         <div className="scroll-arrow"></div>

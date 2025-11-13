@@ -5,8 +5,8 @@ const Gallery = () => {
   const [selectedImage, setSelectedImage] = useState(null);
 
   const images = [
-    "/gallery3.jpg",
-    "/gallery4.jpg", 
+    "/gallery0.jpg",
+    "/gallery3.jpg", 
     "/gallery5.jpg",
     "/room1.webp",
     "/room2.webp",
@@ -46,12 +46,14 @@ const Gallery = () => {
               onClick={() => openModal(image)}
             >
               <img
-                src={image}
-                alt={`Simna Guest House ${index + 1}`}
-                className="gallery-image"
-                onError={(e) => handleImageError(e, index)}
-                loading="lazy" // Better performance
-              />
+  src={image}
+  alt={`Simna Guest House ${index + 1}`}
+  className={`gallery-image ${image.includes("gallery0") ? "gallery0-fix" : ""}`}
+  onError={(e) => handleImageError(e, index)}
+  loading="lazy"
+/>
+
+
               <div className="gallery-overlay">
                 <span className="zoom-icon">🔍</span>
               </div>
